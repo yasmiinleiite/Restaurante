@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Restaurante </title>
+</head>
+<body>
+    <main class="conteiner">
+        <section class="menu">
+            <h1> Restaurante da Yaya </h1>
+            <label> Selecione um prato: </label>
+            <select id="prato">
+                <option value="0"> Selecione seu prato </option>
+                <option value="27"> Macarronada R$: 27,00 </option>
+                <option value="53"> Lasanha R$: 53,00 </option>
+                <option value="30"> Arroz e feijão R$: 30,00 </option>
+                <option value="120"> Frango Caipira R$: 120,00 </option>
+                <option value="55"> Frango frito R$: R$: 55,00 </option>
+                <option value="130"> Picanha R$: 130,00 </option>
+                <option value="18"> Batata Frita R$: 18,00 </option>
+                <option value="60"> Palha Italiana R$: 60,00</option>
+                <option value="60"> Pudim R$: 60,00 </option>
+            </select>
+
+            <div class="quantidade">
+                <label> Quantidade </label>
+                <input type="number" id="quantidade" max="10" min="1" value="1" required/> 
+                 <!-- required: ação obrigatória, ele obriga o usuário a fazer algo  -->
+            </div>
+            <button onclick="calcularTotal()"> Calcular </button>
+
+            <p class="resultado" id="resultado"></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

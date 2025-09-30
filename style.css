@@ -1,0 +1,68 @@
+body{
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    height: 100vh; 
+     /* pega o tamanho da tela e ocupa 100% dela */
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); /* unsplash: pra achar imagens legais */
+    background-size: cover ;
+     /* enquadra a imagem para a tela que estou  */
+    background-repeat: no-repeat; 
+    /* para a imagem não ficar se repetindo */
+    background-position: center;
+    
+    /* background = plano de fundo  */
+}
+
+/* justify-content: center; centralizar as coisas 
+    align-items: center; */
+
+
+.conteiner{ 
+    /* é como uma caaixa que fica as informações mais visuais  */
+    width: 700px;
+    padding: 20px;
+    background-color: rgba(244, 244, 244, 0.8);
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+ 
+}
+
+h1{
+    font-size: 40px;
+    color: #B84C0C;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.menu, .quantidad{
+    padding: 30px;
+    font-size: 30px;
+    margin-left: 10px;
+}
+
+select, input{
+    padding: 15px; 
+    font-size: 20px;
+    margin: 10px;
+
+}
+
+button{
+    padding: 20px;
+    font-size: 20px; 
+    background-color: #B84C0C;
+    color: antiquewhite;
+    border: none;
+    cursor: pointer; /* faz entender que é um botão clicável */
+    margin:30px;
+
+}
+
+.resultado{
+    color: #025e5e;
+}
